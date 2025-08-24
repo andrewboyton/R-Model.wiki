@@ -22,9 +22,8 @@
 * Paul Ware (USA) - PhD
 
 ## Existential psychotherapy and Psychodynamic Therapy
-Irvin D. Yalom (USA) - MD, Psychiatrist
+* Irvin D. Yalom (USA) - MD, Psychiatrist
 
 ## Psychoanalysis and Neuroscience
-Karl Friston - Theoretical neuroscientist
-Mark Solms (South Africa/UK) - PhD
-Karl Friston (UK) - MD, PhD
+* Mark Solms (South Africa/UK) - PhD
+* Karl Friston (UK) - MD, PhD
