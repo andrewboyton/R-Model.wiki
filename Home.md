@@ -1,6 +1,7 @@
 # Welcome to the R-Model wiki!
 
-***
+
+
 
 # R-Model Influencers
 ## Transactional Analysis
